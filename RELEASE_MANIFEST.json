@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "pol_consistency_model.pth",
+      "run": "pol_consistency",
+      "sha256": "e477514e5a47e21bf611bb486ebb1176472448996d5c8e6dd0866415e04527ee",
+      "bytes": 2673362
+    }
+  ]
+}
