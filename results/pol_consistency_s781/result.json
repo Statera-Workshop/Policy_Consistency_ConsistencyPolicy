@@ -1,0 +1,47 @@
+{
+  "model": "pol_consistency_s781",
+  "group": "POL",
+  "stage": "S-train",
+  "metric": "chunk_skill_vs_mean",
+  "value": 0.8125302490546383,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": null,
+    "metric_min": 0.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-19 08:48:53",
+  "extra": {
+    "item": "ConsistencyPolicy",
+    "repo": "lerobot/pusht_keypoints",
+    "source": "cache",
+    "obs_cols": [
+      "observation.state",
+      "observation.environment_state"
+    ],
+    "frames": 25650,
+    "train_episodes": 186,
+    "test_episodes": 20,
+    "train_chunks": 23219,
+    "test_chunks": 2431,
+    "obs_dim": 18,
+    "act_dim": 2,
+    "sample_mse_first10": 0.18045,
+    "sample_mse_last10": 0.0175,
+    "curve_points": 401,
+    "steps": 200000,
+    "train_min": 6.1,
+    "mse_mean_baseline": 0.16857,
+    "mse_1step": 0.0316,
+    "mse_2step": 0.02922,
+    "params": 667424,
+    "peak_vram_gb": 0.05,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.027824241422303022,
+  "last10_loss": 0.013881107658939436,
+  "steps": 200000,
+  "gpu_h": 0.103,
+  "end": "2026-12-19 08:55:02"
+}
