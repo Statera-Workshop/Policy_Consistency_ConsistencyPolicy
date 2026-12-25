@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| ConsistencyPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.807 mean over 8 seeds (range 0.778 - 0.819) |
+| ConsistencyPolicy | M08 control.action_policy | imitation | from_scratch | pass | 0.811 mean over 10 seeds (range 0.778 - 0.843) |
 
 ## Method
 
@@ -28,6 +28,8 @@ Paper: Prasad et al., Consistency Policy (arXiv:2405.07503); Song & Dhariwal, im
 | pol_consistency_s782 | 782 | pass | chunk_skill_vs_mean | 0.819 | 0.029 -> 0.015 | 0.10 | mse_mean_baseline=0.169, mse_1step=0.031, mse_2step=0.035, sample_mse_first10=0.186, sample_mse_last10=0.023, steps=200000, peak_vram_gb=0.050, params=667424 |
 | pol_consistency_s783 | 783 | pass | chunk_skill_vs_mean | 0.778 | 0.029 -> 0.015 | 0.10 | mse_mean_baseline=0.169, mse_1step=0.037, mse_2step=0.038, sample_mse_first10=0.175, sample_mse_last10=0.021, steps=200000, peak_vram_gb=0.050, params=667424 |
 | pol_consistency_s784 | 784 | pass | chunk_skill_vs_mean | 0.815 | 0.029 -> 0.015 | 0.10 | mse_mean_baseline=0.169, mse_1step=0.031, mse_2step=0.028, sample_mse_first10=0.176, sample_mse_last10=0.022, steps=200000, peak_vram_gb=0.050, params=667424 |
+| pol_consistency_s785 | 785 | pass | chunk_skill_vs_mean | 0.810 | 0.029 -> 0.015 | 0.10 | mse_mean_baseline=0.169, mse_1step=0.032, mse_2step=0.028, sample_mse_first10=0.180, sample_mse_last10=0.028, steps=200000, peak_vram_gb=0.050, params=667424 |
+| pol_consistency_s786 | 786 | pass | chunk_skill_vs_mean | 0.843 | 0.029 -> 0.014 | 0.10 | mse_mean_baseline=0.169, mse_1step=0.026, mse_2step=0.024, sample_mse_first10=0.180, sample_mse_last10=0.019, steps=200000, peak_vram_gb=0.050, params=667424 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
